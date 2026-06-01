@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>J&M Ads – Tráfego Pago que Gera Clientes de Verdade</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --black: #0A0A0A;
+  --black2: #111111;
+  --black3: #1A1A1A;
+  --gold: #C9922A;
+  --gold2: #E8B84B;
+  --gold3: #F5D080;
+  --white: #FFFFFF;
+  --gray: #888888;
+  --gray2: #CCCCCC;
+  --border: rgba(201,146,42,0.25);
+  --green-wa: #25D366;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Open Sans', sans-serif;
+  background: var(--black);
+  color: var(--white);
+  line-height: 1.6;
+  font-size: 16px;
+  overflow-x: hidden;
+}
+h1,h2,h3,h4,h5 { font-family: 'Montserrat', sans-serif; }
+
+/* ── GOLD LINE DIVIDER ── */
+.gold-line { width: 60px; height: 3px; background: linear-gradient(90deg, var(--gold), var(--gold2)); border-radius: 2px; }
+.gold-line.center { margin: 0 auto; }
+
+/* ── NAV ── */
+nav {
+  background: rgba(10,10,10,0.97);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+}
+.logo-text {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 26px;
+  letter-spacing: -1px;
+  color: var(--white);
+  line-height: 1;
+}
+.logo-text span { color: var(--gold); }
+.logo-sub {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: var(--gold);
+  display: block;
+  text-align: center;
+  margin-top: 2px;
+}
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--green-wa);
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  white-space: nowrap;
+}
+.nav-btn:hover { opacity: 0.88; }
+.nav-btn svg { width: 18px; height: 18px; }
+
+/* ── HERO ── */
+.hero {
+  background: var(--black);
+  padding: 90px 6% 80px;
+  position: relative;
+  overflow: hidden;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+}
+.hero-bg-glow {
+  position: absolute;
+  top: -200px; right: -200px;
+  width: 700px; height: 700px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,146,42,0.12) 0%, transparent 65%);
+  pointer-events: none;
+}
+.hero-bg-glow2 {
+  position: absolute;
+  bottom: -300px; left: -150px;
+  width: 600px; height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,146,42,0.06) 0%, transparent 65%);
+  pointer-events: none;
+}
+.hero-inner {
+  max-width: 700px;
+  position: relative;
+  z-index: 1;
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(201,146,42,0.12);
+  border: 1px solid rgba(201,146,42,0.4);
+  border-radius: 100px;
+  padding: 7px 18px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gold2);
+  margin-bottom: 32px;
+}
+.hero h1 {
+  font-size: clamp(36px, 5.5vw, 64px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -2px;
+  margin-bottom: 28px;
+  text-transform: uppercase;
+}
+.hero h1 .line-white { color: var(--white); display: block; }
+.hero h1 .line-gold { color: var(--gold); display: block; }
+.hero p {
+  font-size: 17px;
+  color: var(--gray2);
+  max-width: 540px;
+  margin-bottom: 44px;
+  line-height: 1.7;
+}
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  color: var(--black);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 15px;
+  padding: 18px 36px;
+  border-radius: 6px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 24px rgba(201,146,42,0.35);
+}
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(201,146,42,0.5);
+}
+.btn-gold svg { width: 22px; height: 22px; }
+.hero-trust {
+  margin-top: 52px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.07);
+}
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--gray);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+.trust-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+
+/* ── SECTION COMMONS ── */
+section { padding: 80px 6%; }
+.section-tag {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+.section-title {
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 900;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.section-title em { font-style: normal; color: var(--gold); }
+.section-sub {
+  font-size: 16px;
+  color: var(--gray2);
+  max-width: 560px;
+  margin-bottom: 52px;
+  line-height: 1.7;
+}
+
+/* ── PROBLEMA ── */
+.problem-section {
+  background: var(--black2);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.problem-section .inner { max-width: 1100px; margin: 0 auto; text-align: center; }
+.problem-section .section-sub { margin-left: auto; margin-right: auto; }
+.pain-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+.pain-card {
+  background: var(--black3);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 28px 24px;
+  text-align: left;
+  transition: border-color 0.25s;
+}
+.pain-card:hover { border-color: var(--gold); }
+.pain-icon { font-size: 28px; margin-bottom: 14px; }
+.pain-card h4 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--white);
+}
+.pain-card p { font-size: 13px; color: var(--gray); line-height: 1.65; }
+
+/* ── SERVIÇOS ── */
+.services-section { background: var(--black); }
+.services-section .inner { max-width: 1100px; margin: 0 auto; }
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+.svc-card {
+  background: var(--black2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 36px 28px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.svc-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--gold2));
+}
+.svc-card:hover { transform: translateY(-4px); border-color: var(--gold); }
+.svc-card.featured {
+  background: linear-gradient(145deg, #1A1200, #0F0900);
+  border-color: var(--gold);
+}
+.svc-badge {
+  display: inline-block;
+  background: rgba(201,146,42,0.15);
+  border: 1px solid rgba(201,146,42,0.3);
+  color: var(--gold2);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 100px;
+  margin-bottom: 20px;
+}
+.svc-card h3 {
+  font-size: 22px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+  margin-bottom: 12px;
+}
+.svc-card p { font-size: 14px; color: var(--gray2); line-height: 1.7; margin-bottom: 24px; }
+.svc-features { list-style: none; }
+.svc-features li {
+  font-size: 13px;
+  color: var(--gray2);
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.svc-features li:last-child { border-bottom: none; }
+.svc-features li::before { content: '◆'; color: var(--gold); font-size: 8px; flex-shrink: 0; }
+
+/* ── PROCESSO ── */
+.process-section {
+  background: var(--black2);
+  border-top: 1px solid var(--border);
+}
+.process-section .inner { max-width: 1100px; margin: 0 auto; }
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0;
+  position: relative;
+}
+.step {
+  padding: 0 32px 0 0;
+  position: relative;
+}
+.step:last-child { padding-right: 0; }
+.step-num {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 64px;
+  font-weight: 900;
+  color: rgba(201,146,42,0.15);
+  line-height: 1;
+  margin-bottom: 12px;
+  letter-spacing: -3px;
+}
+.step h4 {
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--gold2);
+  margin-bottom: 10px;
+}
+.step p { font-size: 13px; color: var(--gray); line-height: 1.65; }
+.step-divider {
+  position: absolute;
+  top: 28px; right: 0;
+  width: 1px; height: 80px;
+  background: linear-gradient(to bottom, transparent, var(--border), transparent);
+}
+
+/* ── RESULTADOS ── */
+.results-section { background: var(--black); }
+.results-section .inner { max-width: 1100px; margin: 0 auto; }
+.metrics-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-bottom: 56px;
+}
+.metric-card {
+  background: var(--black2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 28px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.metric-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.metric-num {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 42px;
+  font-weight: 900;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 8px;
+  letter-spacing: -2px;
+}
+.metric-label { font-size: 12px; color: var(--gray); line-height: 1.5; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.testimonial {
+  background: var(--black2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px;
+}
+.stars { color: var(--gold); font-size: 18px; margin-bottom: 16px; letter-spacing: 3px; }
+.testimonial blockquote {
+  font-size: 14px;
+  color: var(--gray2);
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-style: italic;
+  border-left: 3px solid var(--gold);
+  padding-left: 16px;
+}
+.testimonial-author { display: flex; align-items: center; gap: 12px; }
+.author-avatar {
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px; font-weight: 800;
+  color: var(--black);
+}
+.author-info strong { display: block; font-size: 13px; font-weight: 700; color: var(--white); }
+.author-info span { font-size: 12px; color: var(--gray); }
+
+/* ── DIFERENCIAIS ── */
+.why-section {
+  background: var(--black2);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.why-section .inner { max-width: 1100px; margin: 0 auto; }
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 28px;
+}
+.why-item { display: flex; gap: 16px; }
+.why-check {
+  width: 32px; height: 32px; min-width: 32px;
+  border-radius: 50%;
+  background: rgba(201,146,42,0.12);
+  border: 1px solid rgba(201,146,42,0.35);
+  display: flex; align-items: center; justify-content: center;
+  margin-top: 2px;
+  font-size: 14px;
+  color: var(--gold);
+  font-weight: 800;
+}
+.why-item h4 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+.why-item p { font-size: 13px; color: var(--gray); line-height: 1.65; }
+
+/* ── CTA FINAL ── */
+.cta-section {
+  background: var(--black);
+  padding: 100px 6%;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.cta-section::before {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 800px; height: 800px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,146,42,0.1) 0%, transparent 65%);
+  pointer-events: none;
+}
+.cta-section h2 {
+  font-size: clamp(30px, 5vw, 56px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  line-height: 1.0;
+  text-transform: uppercase;
+  max-width: 700px;
+  margin: 0 auto 24px;
+  position: relative;
+}
+.cta-section h2 em { font-style: normal; color: var(--gold); }
+.cta-section p {
+  font-size: 17px;
+  color: var(--gray2);
+  max-width: 480px;
+  margin: 0 auto 44px;
+  position: relative;
+  line-height: 1.7;
+}
+.btn-wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--green-wa);
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 16px;
+  padding: 20px 40px;
+  border-radius: 6px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 24px rgba(37,211,102,0.35);
+  position: relative;
+}
+.btn-wa:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(37,211,102,0.45); }
+.btn-wa svg { width: 24px; height: 24px; }
+.cta-note { margin-top: 20px; font-size: 13px; color: var(--gray); position: relative; }
+.cta-tags {
+  margin-top: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+  position: relative;
+}
+.cta-tag {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.cta-tag::before { content: '◆'; font-size: 7px; }
+
+/* ── FOOTER ── */
+footer {
+  background: #050505;
+  border-top: 1px solid var(--border);
+  padding: 28px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+footer p { font-size: 12px; color: var(--gray); }
+.footer-logo {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 20px;
+  color: var(--white);
+  letter-spacing: -1px;
+}
+.footer-logo span { color: var(--gold); }
+
+/* ── FLOATING WA ── */
+.floating-wa {
+  position: fixed;
+  bottom: 28px; right: 28px;
+  z-index: 999;
+  background: var(--green-wa);
+  color: #fff;
+  width: 60px; height: 60px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.45);
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+.floating-wa:hover { transform: scale(1.1); }
+.floating-wa svg { width: 32px; height: 32px; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 640px) {
+  .hero { padding: 60px 5% 52px; min-height: auto; }
+  .hero h1 { font-size: 36px; letter-spacing: -1.5px; }
+  section { padding: 60px 5%; }
+  .steps-grid { grid-template-columns: 1fr; gap: 36px; }
+  .step { padding: 0; }
+  .step-divider { display: none; }
+  .cta-section { padding: 72px 5%; }
+  nav { padding: 14px 5%; }
+  .nav-btn span { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div>
+    <div class="logo-text">J<span>&</span>M</div>
+    <span class="logo-sub">— ADS —</span>
+  </div>
+  <a class="nav-btn" href="https://wa.me/5544999999999?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20tr%C3%A1fego%20pago" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.528 5.863L0 24l6.335-1.508C8.07 23.447 10.003 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.847 0-3.627-.498-5.183-1.438l-.371-.22-3.763.896.939-3.658-.241-.376C2.497 15.634 2 13.869 2 12 2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    <span>Falar no WhatsApp</span>
+  </a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-glow"></div>
+  <div class="hero-bg-glow2"></div>
+  <div class="hero-inner">
+    <div class="hero-badge">Google Ads &amp; Meta Ads · Estratégia · Resultado</div>
+    <h1>
+      <span class="line-white">Seu negócio precisa</span>
+      <span class="line-white">de clientes,</span>
+      <span class="line-gold">não de visitantes.</span>
+    </h1>
+    <p>Gerenciamos suas campanhas no Google e no Meta para atrair pessoas que já estão prontas para comprar — e transformar cada clique em faturamento real.</p>
+    <a class="btn-gold" href="https://wa.me/5544999999999?text=Ol%C3%A1%2C%20quero%20uma%20an%C3%A1lise%20gratuita%20das%20minhas%20campanhas" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.528 5.863L0 24l6.335-1.508C8.07 23.447 10.003 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.847 0-3.627-.498-5.183-1.438l-.371-.22-3.763.896.939-3.658-.241-.376C2.497 15.634 2 13.869 2 12 2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      Quero mais clientes agora
+    </a>
+    <div class="hero-trust">
+      <div class="trust-item"><div class="trust-dot"></div>Sem contrato de fidelidade</div>
+      <div class="trust-item"><div class="trust-dot"></div>Relatórios semanais</div>
+      <div class="trust-item"><div class="trust-dot"></div>Diagnóstico gratuito</div>
+      <div class="trust-item"><div class="trust-dot"></div>Resultado em 30 dias</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="problem-section">
+  <div class="inner">
+    <p class="section-tag" style="text-align:center">O problema</p>
+    <h2 class="section-title" style="text-align:center;max-width:700px;margin:0 auto 16px">Você investe em anúncios <em>e não vê resultado?</em></h2>
+    <div class="gold-line center" style="margin-bottom:16px"></div>
+    <p class="section-sub" style="text-align:center;margin:0 auto 48px">A maioria dos negócios desperdiça dinheiro em tráfego pago por erros que poderiam ser evitados com estratégia.</p>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <div class="pain-icon">💸</div>
+        <h4>Dinheiro indo embora</h4>
+        <p>Campanhas rodando sem segmentação correta, pagando por cliques que nunca viram clientes de verdade.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">📉</div>
+        <h4>Sem consistência</h4>
+        <p>Resultado bom num mês, péssimo no outro. Sem estratégia clara, sem previsibilidade no faturamento.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">😤</div>
+        <h4>Anúncio sem retorno</h4>
+        <p>Muita impressão, poucos cliques, zero venda. A plataforma cobra e o caixa não sente diferença.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">🤯</div>
+        <h4>Complexidade demais</h4>
+        <p>Google Ads, Meta Ads, pixel, funil, criativo... é muita coisa para quem precisa focar no negócio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="services-section">
+  <div class="inner">
+    <p class="section-tag">O que fazemos</p>
+    <h2 class="section-title">Tráfego pago estratégico, <em>do anúncio ao cliente</em></h2>
+    <div class="gold-line" style="margin-bottom:20px"></div>
+    <p class="section-sub">Cuidamos de tudo: criação, segmentação, testes, otimização e relatórios — para você só se preocupar em atender os clientes que chegam.</p>
+    <div class="services-grid">
+      <div class="svc-card">
+        <div class="svc-badge">Google Ads</div>
+        <h3>Rede de Pesquisa</h3>
+        <p>Quando o cliente procura, sua empresa aparece. Apareça nos primeiros resultados do Google para quem já está procurando o que você vende.</p>
+        <ul class="svc-features">
+          <li>Campanhas de pesquisa otimizadas</li>
+          <li>Palavras-chave estratégicas</li>
+          <li>Extensões de anúncio profissionais</li>
+          <li>Rastreamento de conversão completo</li>
+          <li>Relatório semanal de performance</li>
+        </ul>
+      </div>
+      <div class="svc-card featured">
+        <div class="svc-badge">Meta Ads</div>
+        <h3>Facebook &amp; Instagram</h3>
+        <p>Seu anúncio aparece para as pessoas certas na sua cidade — não para todo mundo. Segmentação inteligente que leva o cliente direto ao WhatsApp.</p>
+        <ul class="svc-features">
+          <li>Campanhas de clique para WhatsApp</li>
+          <li>Segmentação por localização e interesse</li>
+          <li>Criativos que param o scroll</li>
+          <li>Testes A/B de públicos e criativos</li>
+          <li>Pixel e rastreamento configurados</li>
+        </ul>
+      </div>
+      <div class="svc-card">
+        <div class="svc-badge">Gestão Completa</div>
+        <h3>Google + Meta Ads</h3>
+        <p>Estratégia integrada nas duas plataformas com otimização contínua, testes e relatórios claros. Você sabe exatamente onde cada real está indo.</p>
+        <ul class="svc-features">
+          <li>Estratégia integrada multi-plataforma</li>
+          <li>Otimização contínua das campanhas</li>
+          <li>Dashboard de resultados em tempo real</li>
+          <li>Reunião mensal de performance</li>
+          <li>Suporte direto via WhatsApp</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSO -->
+<section class="process-section">
+  <div class="inner">
+    <p class="section-tag">Como funciona</p>
+    <h2 class="section-title">Do diagnóstico ao resultado <em>em 4 passos</em></h2>
+    <div class="gold-line" style="margin-bottom:20px"></div>
+    <p class="section-sub">Processo transparente, sem jargão, sem promessa vazia. Você acompanha cada etapa.</p>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h4>Diagnóstico gratuito</h4>
+        <p>Analisamos seu negócio, concorrência e potencial antes de qualquer investimento. Sem compromisso.</p>
+        <div class="step-divider"></div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h4>Estratégia sob medida</h4>
+        <p>Montamos o plano ideal: quais plataformas, públicos, orçamento e metas realistas para o seu nicho.</p>
+        <div class="step-divider"></div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h4>Lançamento e testes</h4>
+        <p>Subimos as campanhas e testamos criativos e segmentações para encontrar o que converte mais.</p>
+        <div class="step-divider"></div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <h4>Escala e relatório</h4>
+        <p>Com o que funciona identificado, escalamos o investimento e você acompanha tudo com relatório claro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTADOS -->
+<section class="results-section">
+  <div class="inner">
+    <p class="section-tag">Resultados</p>
+    <h2 class="section-title">Números que <em>falam por si</em></h2>
+    <div class="gold-line" style="margin-bottom:20px"></div>
+    <p class="section-sub">Média dos clientes ativos sob nossa gestão nos últimos 6 meses.</p>
+    <div class="metrics-row">
+      <div class="metric-card">
+        <div class="metric-num">3,2x</div>
+        <div class="metric-label">Retorno médio sobre investimento (ROAS)</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num">-42%</div>
+        <div class="metric-label">Redução no custo por lead após 60 dias</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num">+180%</div>
+        <div class="metric-label">Aumento de cliques qualificados no 1º mês</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num">48h</div>
+        <div class="metric-label">Tempo médio para subir a primeira campanha</div>
+      </div>
+    </div>
+    <div class="testimonials">
+      <div class="testimonial">
+        <div class="stars">★★★★★</div>
+        <blockquote>Antes eu gastava no Google e não via retorno nenhum. Depois de um mês com a J&M Ads, meu WhatsApp não para de receber mensagens de clientes novos.</blockquote>
+        <div class="testimonial-author">
+          <div class="author-avatar">MR</div>
+          <div class="author-info">
+            <strong>Marcos R.</strong>
+            <span>Clínica odontológica – São Paulo</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="stars">★★★★★</div>
+        <blockquote>A equipe é muito transparente, me mostra relatório toda semana. Consegui dobrar o número de pedidos sem aumentar o investimento.</blockquote>
+        <div class="testimonial-author">
+          <div class="author-avatar">CF</div>
+          <div class="author-info">
+            <strong>Camila F.</strong>
+            <span>E-commerce de moda – Curitiba</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="stars">★★★★★</div>
+        <blockquote>Em 45 dias já havia recuperado o investimento de 6 meses. Profissionalismo e resultado real. Recomendo demais.</blockquote>
+        <div class="testimonial-author">
+          <div class="author-avatar">RA</div>
+          <div class="author-info">
+            <strong>Ricardo A.</strong>
+            <span>Academia de musculação – Londrina</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="why-section">
+  <div class="inner">
+    <p class="section-tag">Por que a J&M Ads</p>
+    <h2 class="section-title">O que nos diferencia <em>dos outros gestores</em></h2>
+    <div class="gold-line" style="margin-bottom:52px"></div>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="why-check">✓</div>
+        <div>
+          <h4>Foco em resultado, não em relatório bonito</h4>
+          <p>Nossa métrica principal é o seu faturamento, não impressões ou alcance.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-check">✓</div>
+        <div>
+          <h4>Atendimento direto, sem intermediários</h4>
+          <p>Você fala diretamente com quem gerencia as campanhas. Sem surpresas.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-check">✓</div>
+        <div>
+          <h4>Google Ads + Meta Ads na mesma gestão</h4>
+          <p>Estratégia integrada entre as duas maiores plataformas de anúncios do mundo.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-check">✓</div>
+        <div>
+          <h4>Transparência total no investimento</h4>
+          <p>Você sabe quanto investiu, quanto gastou e quanto voltou — sempre.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-check">✓</div>
+        <div>
+          <h4>Sem contrato longo de fidelidade</h4>
+          <p>Continuamos porque os resultados nos mantêm, não porque um papel te prende.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-check">✓</div>
+        <div>
+          <h4>Diagnóstico gratuito antes de qualquer proposta</h4>
+          <p>Analisamos seu potencial antes de você investir um centavo sequer.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-section">
+  <h2>Pronto para parar de desperdiçar <em>e começar a vender?</em></h2>
+  <p>Fale com a gente agora e ganhe um diagnóstico gratuito das suas campanhas — ou do seu potencial de crescimento.</p>
+  <a class="btn-wa" href="https://wa.me/5544999999999?text=Ol%C3%A1%2C%20quero%20um%20diagn%C3%B3stico%20gratuito%20das%20minhas%20campanhas" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.528 5.863L0 24l6.335-1.508C8.07 23.447 10.003 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.847 0-3.627-.498-5.183-1.438l-.371-.22-3.763.896.939-3.658-.241-.376C2.497 15.634 2 13.869 2 12 2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    Chame no WhatsApp agora
+  </a>
+  <p class="cta-note">Sem compromisso. Diagnóstico 100% gratuito.</p>
+  <div class="cta-tags">
+    <span class="cta-tag">Estratégia</span>
+    <span class="cta-tag">Foco</span>
+    <span class="cta-tag">Resultados</span>
+    <span class="cta-tag">Anúncio Certo</span>
+    <span class="cta-tag">Público Certo</span>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="footer-logo">J<span>&</span>M <span style="font-size:12px;letter-spacing:3px;color:var(--gold)">ADS</span></div>
+  </div>
+  <p>© 2025 J&M Ads – Gestão de Tráfego Pago</p>
+  <p>Campo Mourão – PR · Brasil</p>
+</footer>
+
+<!-- FLOATING WA -->
+<a class="floating-wa" href="https://wa.me/5544999999999?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20saber%20mais" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.528 5.863L0 24l6.335-1.508C8.07 23.447 10.003 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.847 0-3.627-.498-5.183-1.438l-.371-.22-3.763.896.939-3.658-.241-.376C2.497 15.634 2 13.869 2 12 2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+</a>
+
+</body>
+</html>
