@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade – J&M Ads</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --black: #0A0A0A;
+  --black2: #111111;
+  --black3: #1A1A1A;
+  --gold: #C9922A;
+  --gold2: #E8B84B;
+  --white: #FFFFFF;
+  --gray: #888888;
+  --gray2: #CCCCCC;
+  --border: rgba(201,146,42,0.25);
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Open Sans', sans-serif;
+  background: var(--black);
+  color: var(--white);
+  line-height: 1.7;
+  font-size: 16px;
+}
+h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+
+nav {
+  background: rgba(10,10,10,0.97);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo-text {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 24px;
+  letter-spacing: -1px;
+  color: var(--white);
+  text-decoration: none;
+}
+.logo-text span { color: var(--gold); }
+.logo-sub {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: var(--gold);
+  display: block;
+  text-align: center;
+  margin-top: 2px;
+}
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gray2);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.back-btn:hover { color: var(--gold); }
+
+.page-hero {
+  background: var(--black2);
+  border-bottom: 1px solid var(--border);
+  padding: 60px 6% 50px;
+}
+.page-hero .tag {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+.page-hero h1 {
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+.page-hero h1 em { font-style: normal; color: var(--gold); }
+.gold-line { width: 60px; height: 3px; background: linear-gradient(90deg, var(--gold), var(--gold2)); border-radius: 2px; margin-bottom: 20px; }
+.page-hero p { font-size: 15px; color: var(--gray); max-width: 560px; }
+
+.content {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 60px 6%;
+}
+
+.content section {
+  padding: 0;
+  margin-bottom: 48px;
+}
+
+.content section:last-child { margin-bottom: 0; }
+
+.content h2 {
+  font-size: 18px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--gold2);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.content h2::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 20px;
+  background: linear-gradient(to bottom, var(--gold), var(--gold2));
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.content p {
+  font-size: 15px;
+  color: var(--gray2);
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+.content p:last-child { margin-bottom: 0; }
+
+.content ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+.content ul li {
+  font-size: 15px;
+  color: var(--gray2);
+  line-height: 1.7;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.content ul li:last-child { border-bottom: none; }
+.content ul li::before {
+  content: '◆';
+  color: var(--gold);
+  font-size: 8px;
+  margin-top: 7px;
+  flex-shrink: 0;
+}
+
+.highlight-box {
+  background: var(--black2);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-top: 16px;
+}
+.highlight-box p { color: var(--gray2); font-size: 15px; margin-bottom: 10px; }
+.highlight-box p:last-child { margin-bottom: 0; }
+.highlight-box a {
+  color: var(--gold2);
+  text-decoration: none;
+  font-weight: 600;
+}
+.highlight-box a:hover { text-decoration: underline; }
+
+.update-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(201,146,42,0.1);
+  border: 1px solid rgba(201,146,42,0.3);
+  border-radius: 100px;
+  padding: 6px 16px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--gold2);
+  letter-spacing: 0.5px;
+  margin-bottom: 48px;
+}
+
+footer {
+  background: #050505;
+  border-top: 1px solid var(--border);
+  padding: 28px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+footer p { font-size: 12px; color: var(--gray); }
+.footer-logo {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 18px;
+  color: var(--white);
+  letter-spacing: -1px;
+}
+.footer-logo span { color: var(--gold); }
+
+@media (max-width: 640px) {
+  .page-hero { padding: 48px 5% 40px; }
+  .content { padding: 48px 5%; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo-text">
+    <div>J<span>&</span>M</div>
+    <span class="logo-sub">— ADS —</span>
+  </a>
+  <a class="back-btn" href="index.html">
+    ← Voltar ao site
+  </a>
+</nav>
+
+<div class="page-hero">
+  <p class="tag">Transparência e segurança</p>
+  <h1>Política de <em>Privacidade</em></h1>
+  <div class="gold-line"></div>
+  <p>Entenda como a J&M Ads coleta, utiliza e protege as suas informações pessoais.</p>
+</div>
+
+<div class="content">
+
+  <div class="update-badge">Última atualização: maio de 2025</div>
+
+  <section>
+    <h2>Quem somos</h2>
+    <p>A <strong style="color:var(--white)">J&M Ads</strong> é uma agência especializada em gestão de tráfego pago (Google Ads e Meta Ads), com sede em Campo Mourão – PR, Brasil. Este documento descreve como tratamos os dados pessoais de visitantes e clientes do nosso site.</p>
+  </section>
+
+  <section>
+    <h2>Dados que coletamos</h2>
+    <p>Podemos coletar as seguintes informações:</p>
+    <ul>
+      <li>Nome, telefone e e-mail quando você entra em contato pelo WhatsApp ou formulários</li>
+      <li>Dados de navegação (páginas visitadas, tempo de permanência, dispositivo utilizado) por meio de cookies e ferramentas de análise como Google Analytics e Meta Pixel</li>
+      <li>Informações de localização aproximada com base no IP para fins de segmentação de anúncios</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Como usamos seus dados</h2>
+    <p>As informações coletadas são utilizadas exclusivamente para:</p>
+    <ul>
+      <li>Entrar em contato para apresentação de serviços e suporte comercial</li>
+      <li>Otimizar nossas campanhas de marketing e melhorar a experiência do usuário no site</li>
+      <li>Cumprir obrigações legais e regulatórias quando necessário</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Cookies e rastreamento</h2>
+    <p>Utilizamos cookies e pixels de rastreamento (Google Ads, Meta Pixel) para medir o desempenho das nossas campanhas e personalizar anúncios. Ao continuar navegando neste site, você concorda com o uso dessas tecnologias.</p>
+    <p>Você pode gerenciar ou desativar cookies pelas configurações do seu navegador a qualquer momento, sem prejuízo ao acesso ao site.</p>
+  </section>
+
+  <section>
+    <h2>Compartilhamento de dados</h2>
+    <p>A J&M Ads <strong style="color:var(--white)">não vende, aluga ou compartilha</strong> seus dados pessoais com terceiros para fins comerciais. Os dados podem ser processados por plataformas como Google e Meta apenas no contexto da gestão de anúncios, conforme as políticas de privacidade dessas empresas.</p>
+  </section>
+
+  <section>
+    <h2>Seus direitos (LGPD)</h2>
+    <p>Em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você tem direito a:</p>
+    <ul>
+      <li>Confirmar se tratamos seus dados pessoais</li>
+      <li>Solicitar acesso, correção ou exclusão dos seus dados</li>
+      <li>Revogar o consentimento dado a qualquer momento</li>
+      <li>Solicitar a portabilidade dos seus dados</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Segurança das informações</h2>
+    <p>Adotamos medidas técnicas e organizacionais para proteger seus dados contra acesso não autorizado, alteração, divulgação ou destruição. Nenhum método de transmissão pela internet é 100% seguro, mas nos comprometemos a utilizar as melhores práticas disponíveis.</p>
+  </section>
+
+  <section>
+    <h2>Contato</h2>
+    <p>Caso tenha dúvidas sobre esta Política de Privacidade ou queira exercer seus direitos, entre em contato diretamente:</p>
+    <div class="highlight-box">
+      <p><strong style="color:var(--white)">J&M Ads – Gestão de Tráfego Pago</strong></p>
+      <p>Campo Mourão – PR, Brasil</p>
+      <p>WhatsApp: <a href="https://wa.me/5544999963295?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20a%20pol%C3%ADtica%20de%20privacidade" target="_blank" rel="noopener">(44) 99996-3295</a></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Alterações nesta política</h2>
+    <p>Esta política pode ser atualizada periodicamente. Recomendamos que você revise esta página regularmente. O uso continuado do site após qualquer alteração implica na aceitação da nova versão.</p>
+  </section>
+
+</div>
+
+<footer>
+  <div class="footer-logo">J<span>&</span>M <span style="font-size:12px;letter-spacing:3px;color:var(--gold)">ADS</span></div>
+  <p>© 2025 J&M Ads – Gestão de Tráfego Pago</p>
+  <p>Campo Mourão – PR · Brasil</p>
+</footer>
+
+</body>
+</html>
